@@ -20,7 +20,7 @@ I enjoy putting together mods and useful tools, with a primary focus on small sy
 | Obenseuer | [Portable Music Player](https://github.com/Skeptic043/Obenseuer-Portable-Music-Player) · [Interaction Range](https://github.com/Skeptic043/Obenseuer-Interaction-Range) · [Probable Cause](https://github.com/Skeptic043/Obenseuer-Probable-Cause) |
 | Mon Bazou | [Better Radio](https://github.com/Skeptic043/MonBazouBetterRadio) · [Working Side Mirrors](https://github.com/Skeptic043/MonBazouWorkingSideMirrors) · [Deft Hands](https://github.com/Skeptic043/MonBazouDeftHands) |
 
-I have also previously contributed catalog updates and fixes to [Sailwind Mod Synchronizer](https://github.com/foxyv/SailwindModSynchronizer).
+I also regularly contribute catalog updates, fixes, and feature updates to [Sailwind Mod Synchronizer](https://github.com/foxyv/SailwindModSynchronizer).
 
 ## Technical references
 
